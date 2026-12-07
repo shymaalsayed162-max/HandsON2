@@ -1,0 +1,84 @@
+
+/* Element Selector */
+body {
+    background-color: #eaf4ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* ID Selector */
+#page-title {
+    color: #243b64;
+    font-size: 35px;
+}
+
+/* Class Selector */
+.profile-card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border: 2px solid #b8d8f5;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+
+/* Image Styling */
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+/* Grouping Selector */
+h2, h1 {
+    color: #243b64;
+}
+
+/* Descendant Selector */
+.profile-card p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Span Styling */
+.highlight {
+    color: #4682b4;
+    font-weight: bold;
+}
+
+/* Skills */
+.skill {
+    display: inline-block;
+    background-color: #dceeff;
+    color: #243b64;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/* Display Examples */
+.info {
+    display: block;
+}
+
+.footer {
+    display: block;
+}
+
+/* Specificity Example */
+p {
+    color: red;
+}
+
+.profile-card p {
+    color: #555;
+}
+
+#special {
+    color: green;
+}
+
+/* Hidden Element Example */
+.hidden {
+    display: none;
+}
